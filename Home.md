@@ -9,3 +9,5 @@ In general, the algorithm has been designed to operate on databases containing t
 2. Apriori needs multiple scans of the database to check the support of each itemset generated and this leads to high costs.
 
 These shortcomings can be overcome using the FP growth algorithm.
+
+## Support threshold=50%, Confidence= 60%
