@@ -10,4 +10,6 @@ In general, the algorithm has been designed to operate on databases containing t
 
 These shortcomings can be overcome using the FP growth algorithm.
 
-## Support threshold=50%, Confidence= 60%
+# How does FP Growth Algorithm Work
+
+![](https://github.com/Pramodgopinathan/FB-Growth/blob/64f49fb3553cea03f3f28937377538c8df2c1c9d/Table%201.0.png)
